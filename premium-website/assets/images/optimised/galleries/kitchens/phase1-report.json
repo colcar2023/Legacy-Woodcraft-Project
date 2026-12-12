@@ -1,0 +1,774 @@
+[
+  {
+    "name": "kitchens-01.jpg",
+    "width": 5145,
+    "height": 3728,
+    "originalBytes": 2482791,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 47080,
+        "jpegBytes": 52437,
+        "height": 464
+      },
+      {
+        "width": 960,
+        "webpBytes": 91308,
+        "jpegBytes": 104265,
+        "height": 696
+      },
+      {
+        "width": 1600,
+        "webpBytes": 217256,
+        "jpegBytes": 258996,
+        "height": 1160
+      }
+    ]
+  },
+  {
+    "name": "kitchens-02.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 3050310,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 44528,
+        "jpegBytes": 48463,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 89712,
+        "jpegBytes": 98819,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 210594,
+        "jpegBytes": 241540,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-03.jpg",
+    "width": 1599,
+    "height": 1599,
+    "originalBytes": 112155,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 18406,
+        "jpegBytes": 28993,
+        "height": 640
+      },
+      {
+        "width": 960,
+        "webpBytes": 35096,
+        "jpegBytes": 56702,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "name": "kitchens-04.jpg",
+    "width": 1599,
+    "height": 1599,
+    "originalBytes": 119133,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 21048,
+        "jpegBytes": 32978,
+        "height": 640
+      },
+      {
+        "width": 960,
+        "webpBytes": 38320,
+        "jpegBytes": 62578,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "name": "kitchens-05.jpg",
+    "width": 1409,
+    "height": 1410,
+    "originalBytes": 131620,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 22536,
+        "jpegBytes": 32890,
+        "height": 640
+      },
+      {
+        "width": 960,
+        "webpBytes": 41806,
+        "jpegBytes": 63836,
+        "height": 961
+      }
+    ]
+  },
+  {
+    "name": "kitchens-06.jpg",
+    "width": 1551,
+    "height": 1550,
+    "originalBytes": 174877,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 26496,
+        "jpegBytes": 38899,
+        "height": 640
+      },
+      {
+        "width": 960,
+        "webpBytes": 48890,
+        "jpegBytes": 75877,
+        "height": 959
+      }
+    ]
+  },
+  {
+    "name": "kitchens-07.jpg",
+    "width": 1600,
+    "height": 1200,
+    "originalBytes": 80882,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 16342,
+        "jpegBytes": 24141,
+        "height": 480
+      },
+      {
+        "width": 960,
+        "webpBytes": 27552,
+        "jpegBytes": 43507,
+        "height": 720
+      },
+      {
+        "width": 1600,
+        "webpBytes": 49582,
+        "jpegBytes": 58513,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "name": "kitchens-08.jpg",
+    "width": 1200,
+    "height": 1600,
+    "originalBytes": 116901,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 22768,
+        "jpegBytes": 37627,
+        "height": 853
+      },
+      {
+        "width": 960,
+        "webpBytes": 41864,
+        "jpegBytes": 73107,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "name": "kitchens-09.jpg",
+    "width": 1600,
+    "height": 1200,
+    "originalBytes": 158559,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 23278,
+        "jpegBytes": 31334,
+        "height": 480
+      },
+      {
+        "width": 960,
+        "webpBytes": 45422,
+        "jpegBytes": 60627,
+        "height": 720
+      },
+      {
+        "width": 1600,
+        "webpBytes": 102024,
+        "jpegBytes": 139252,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "name": "kitchens-10.jpg",
+    "width": 1093,
+    "height": 1456,
+    "originalBytes": 128367,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 31560,
+        "jpegBytes": 45580,
+        "height": 853
+      },
+      {
+        "width": 960,
+        "webpBytes": 60256,
+        "jpegBytes": 89099,
+        "height": 1279
+      }
+    ]
+  },
+  {
+    "name": "kitchens-11.jpg",
+    "width": 3888,
+    "height": 2915,
+    "originalBytes": 810137,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 26880,
+        "jpegBytes": 34789,
+        "height": 479
+      },
+      {
+        "width": 960,
+        "webpBytes": 52738,
+        "jpegBytes": 68939,
+        "height": 720
+      },
+      {
+        "width": 1600,
+        "webpBytes": 129836,
+        "jpegBytes": 167799,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "name": "kitchens-12.jpg",
+    "width": 4032,
+    "height": 3024,
+    "originalBytes": 693025,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 25000,
+        "jpegBytes": 33068,
+        "height": 480
+      },
+      {
+        "width": 960,
+        "webpBytes": 46854,
+        "jpegBytes": 63390,
+        "height": 720
+      },
+      {
+        "width": 1600,
+        "webpBytes": 106526,
+        "jpegBytes": 147501,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "name": "kitchens-13.jpg",
+    "width": 5662,
+    "height": 3775,
+    "originalBytes": 2113031,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 34708,
+        "jpegBytes": 38029,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 66024,
+        "jpegBytes": 74245,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 161742,
+        "jpegBytes": 181259,
+        "height": 1066
+      }
+    ]
+  },
+  {
+    "name": "kitchens-14.jpg",
+    "width": 5090,
+    "height": 3391,
+    "originalBytes": 708305,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 20430,
+        "jpegBytes": 28244,
+        "height": 426
+      },
+      {
+        "width": 960,
+        "webpBytes": 35914,
+        "jpegBytes": 52138,
+        "height": 639
+      },
+      {
+        "width": 1600,
+        "webpBytes": 72378,
+        "jpegBytes": 113643,
+        "height": 1066
+      }
+    ]
+  },
+  {
+    "name": "kitchens-15.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 1263806,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 20512,
+        "jpegBytes": 27779,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 39294,
+        "jpegBytes": 54051,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 94636,
+        "jpegBytes": 130129,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-16.jpg",
+    "width": 3774,
+    "height": 5661,
+    "originalBytes": 2028541,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 44336,
+        "jpegBytes": 57331,
+        "height": 960
+      },
+      {
+        "width": 960,
+        "webpBytes": 89690,
+        "jpegBytes": 113842,
+        "height": 1440
+      },
+      {
+        "width": 1600,
+        "webpBytes": 233362,
+        "jpegBytes": 286832,
+        "height": 2400
+      }
+    ]
+  },
+  {
+    "name": "kitchens-17.jpg",
+    "width": 3780,
+    "height": 5670,
+    "originalBytes": 2105705,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 48228,
+        "jpegBytes": 62304,
+        "height": 960
+      },
+      {
+        "width": 960,
+        "webpBytes": 99220,
+        "jpegBytes": 126377,
+        "height": 1440
+      },
+      {
+        "width": 1600,
+        "webpBytes": 267126,
+        "jpegBytes": 323690,
+        "height": 2400
+      }
+    ]
+  },
+  {
+    "name": "kitchens-18.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 2007041,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 24172,
+        "jpegBytes": 29388,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 47508,
+        "jpegBytes": 57472,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 111394,
+        "jpegBytes": 135796,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-19.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 1595430,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 34038,
+        "jpegBytes": 42094,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 65700,
+        "jpegBytes": 82624,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 146440,
+        "jpegBytes": 193494,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-20.jpg",
+    "width": 4740,
+    "height": 3522,
+    "originalBytes": 942816,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 23814,
+        "jpegBytes": 34340,
+        "height": 475
+      },
+      {
+        "width": 960,
+        "webpBytes": 45958,
+        "jpegBytes": 66593,
+        "height": 713
+      },
+      {
+        "width": 1600,
+        "webpBytes": 103620,
+        "jpegBytes": 155760,
+        "height": 1189
+      }
+    ]
+  },
+  {
+    "name": "kitchens-21.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 1739498,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 16444,
+        "jpegBytes": 23009,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 28656,
+        "jpegBytes": 41432,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 60482,
+        "jpegBytes": 90994,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-22.jpg",
+    "width": 3516,
+    "height": 5275,
+    "originalBytes": 1755349,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 47662,
+        "jpegBytes": 68162,
+        "height": 960
+      },
+      {
+        "width": 960,
+        "webpBytes": 88506,
+        "jpegBytes": 129412,
+        "height": 1440
+      },
+      {
+        "width": 1600,
+        "webpBytes": 218332,
+        "jpegBytes": 304617,
+        "height": 2400
+      }
+    ]
+  },
+  {
+    "name": "kitchens-23.jpg",
+    "width": 3840,
+    "height": 5760,
+    "originalBytes": 1817716,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 47880,
+        "jpegBytes": 68558,
+        "height": 960
+      },
+      {
+        "width": 960,
+        "webpBytes": 94428,
+        "jpegBytes": 137453,
+        "height": 1440
+      },
+      {
+        "width": 1600,
+        "webpBytes": 235248,
+        "jpegBytes": 336752,
+        "height": 2400
+      }
+    ]
+  },
+  {
+    "name": "kitchens-24.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 1983428,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 23690,
+        "jpegBytes": 33676,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 45778,
+        "jpegBytes": 65147,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 107476,
+        "jpegBytes": 157460,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-25.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 1912831,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 26888,
+        "jpegBytes": 34262,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 53222,
+        "jpegBytes": 68501,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 126864,
+        "jpegBytes": 167756,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-26.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 2278238,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 36520,
+        "jpegBytes": 43500,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 72132,
+        "jpegBytes": 87666,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 174338,
+        "jpegBytes": 215329,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-27.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 2618651,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 39528,
+        "jpegBytes": 44156,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 76470,
+        "jpegBytes": 89078,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 178062,
+        "jpegBytes": 214795,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-28.jpg",
+    "width": 5760,
+    "height": 3840,
+    "originalBytes": 2327725,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 24374,
+        "jpegBytes": 33785,
+        "height": 427
+      },
+      {
+        "width": 960,
+        "webpBytes": 42114,
+        "jpegBytes": 61294,
+        "height": 640
+      },
+      {
+        "width": 1600,
+        "webpBytes": 88220,
+        "jpegBytes": 138852,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "name": "kitchens-29.jpg",
+    "width": 1200,
+    "height": 1600,
+    "originalBytes": 134039,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 31784,
+        "jpegBytes": 47528,
+        "height": 853
+      },
+      {
+        "width": 960,
+        "webpBytes": 54620,
+        "jpegBytes": 86907,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "name": "kitchens-30.jpg",
+    "width": 920,
+    "height": 1228,
+    "originalBytes": 115411,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 45974,
+        "jpegBytes": 61412,
+        "height": 854
+      }
+    ]
+  },
+  {
+    "name": "kitchens-31.jpg",
+    "width": 1600,
+    "height": 1200,
+    "originalBytes": 118258,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 18328,
+        "jpegBytes": 27359,
+        "height": 480
+      },
+      {
+        "width": 960,
+        "webpBytes": 34306,
+        "jpegBytes": 52338,
+        "height": 720
+      },
+      {
+        "width": 1600,
+        "webpBytes": 73532,
+        "jpegBytes": 95287,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "name": "kitchens-32.jpg",
+    "width": 1200,
+    "height": 1600,
+    "originalBytes": 219983,
+    "variants": [
+      {
+        "width": 640,
+        "webpBytes": 65574,
+        "jpegBytes": 81669,
+        "height": 853
+      },
+      {
+        "width": 960,
+        "webpBytes": 123536,
+        "jpegBytes": 158440,
+        "height": 1280
+      }
+    ]
+  }
+]

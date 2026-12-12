@@ -1,0 +1,292 @@
+{
+  "hero": [
+    {
+      "name": "hero-kitchen-1280.jpg",
+      "width": 1280,
+      "height": 853,
+      "originalBytes": 113313,
+      "variants": [
+        {
+          "width": 640,
+          "height": 427,
+          "webpBytes": 22246,
+          "jpegBytes": 29185
+        },
+        {
+          "width": 1280,
+          "height": 853,
+          "webpBytes": 67404,
+          "jpegBytes": 98535
+        }
+      ]
+    },
+    {
+      "name": "hero-kitchen-1920.jpg",
+      "width": 1920,
+      "height": 1280,
+      "originalBytes": 228640,
+      "variants": [
+        {
+          "width": 640,
+          "height": 427,
+          "webpBytes": 21362,
+          "jpegBytes": 28526
+        },
+        {
+          "width": 1280,
+          "height": 853,
+          "webpBytes": 67146,
+          "jpegBytes": 91407
+        },
+        {
+          "width": 1920,
+          "height": 1280,
+          "webpBytes": 133752,
+          "jpegBytes": 196246
+        }
+      ]
+    }
+  ],
+  "workshop": [
+    {
+      "name": "workshop-detail-640.jpg",
+      "width": 640,
+      "height": 427,
+      "originalBytes": 32293,
+      "variants": [
+        {
+          "width": 640,
+          "height": 427,
+          "webpBytes": 18992,
+          "jpegBytes": 28608
+        }
+      ]
+    },
+    {
+      "name": "workshop-detail-1200.jpg",
+      "width": 1200,
+      "height": 800,
+      "originalBytes": 84159,
+      "variants": [
+        {
+          "width": 640,
+          "height": 427,
+          "webpBytes": 19214,
+          "jpegBytes": 27003
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webpBytes": 44880,
+          "jpegBytes": 74118
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "name": "category-commercial-640.jpg",
+      "width": 640,
+      "height": 480,
+      "originalBytes": 61162,
+      "variants": [
+        {
+          "width": 640,
+          "height": 480,
+          "webpBytes": 40412,
+          "jpegBytes": 52879
+        }
+      ]
+    },
+    {
+      "name": "category-commercial-1200.jpg",
+      "width": 1200,
+      "height": 900,
+      "originalBytes": 172310,
+      "variants": [
+        {
+          "width": 640,
+          "height": 480,
+          "webpBytes": 39876,
+          "jpegBytes": 50473
+        },
+        {
+          "width": 1200,
+          "height": 900,
+          "webpBytes": 105062,
+          "jpegBytes": 150437
+        }
+      ]
+    },
+    {
+      "name": "category-fitted-furniture-640.jpg",
+      "width": 640,
+      "height": 480,
+      "originalBytes": 50974,
+      "variants": [
+        {
+          "width": 640,
+          "height": 480,
+          "webpBytes": 36440,
+          "jpegBytes": 45724
+        }
+      ]
+    },
+    {
+      "name": "category-fitted-furniture-1200.jpg",
+      "width": 1200,
+      "height": 900,
+      "originalBytes": 143227,
+      "variants": [
+        {
+          "width": 640,
+          "height": 480,
+          "webpBytes": 36164,
+          "jpegBytes": 44290
+        },
+        {
+          "width": 1200,
+          "height": 900,
+          "webpBytes": 95380,
+          "jpegBytes": 128650
+        }
+      ]
+    },
+    {
+      "name": "category-kitchens-640.jpg",
+      "width": 640,
+      "height": 464,
+      "originalBytes": 62729,
+      "variants": [
+        {
+          "width": 640,
+          "height": 464,
+          "webpBytes": 47928,
+          "jpegBytes": 55738
+        }
+      ]
+    },
+    {
+      "name": "category-kitchens-1200.jpg",
+      "width": 1200,
+      "height": 870,
+      "originalBytes": 188735,
+      "variants": [
+        {
+          "width": 640,
+          "height": 464,
+          "webpBytes": 48404,
+          "jpegBytes": 53443
+        },
+        {
+          "width": 1200,
+          "height": 870,
+          "webpBytes": 137684,
+          "jpegBytes": 167691
+        }
+      ]
+    },
+    {
+      "name": "category-panelling-640.jpg",
+      "width": 640,
+      "height": 853,
+      "originalBytes": 79646,
+      "variants": [
+        {
+          "width": 640,
+          "height": 853,
+          "webpBytes": 54936,
+          "jpegBytes": 69012
+        }
+      ]
+    },
+    {
+      "name": "category-panelling-1200.jpg",
+      "width": 1200,
+      "height": 1600,
+      "originalBytes": 240132,
+      "variants": [
+        {
+          "width": 640,
+          "height": 853,
+          "webpBytes": 56068,
+          "jpegBytes": 64387
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webpBytes": 162126,
+          "jpegBytes": 209954
+        }
+      ]
+    },
+    {
+      "name": "category-stairs-residential-640.jpg",
+      "width": 640,
+      "height": 853,
+      "originalBytes": 104303,
+      "variants": [
+        {
+          "width": 640,
+          "height": 853,
+          "webpBytes": 77562,
+          "jpegBytes": 90936
+        }
+      ]
+    },
+    {
+      "name": "category-stairs-residential-1200.jpg",
+      "width": 1200,
+      "height": 1600,
+      "originalBytes": 332148,
+      "variants": [
+        {
+          "width": 640,
+          "height": 853,
+          "webpBytes": 87682,
+          "jpegBytes": 85460
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webpBytes": 259722,
+          "jpegBytes": 268172
+        }
+      ]
+    },
+    {
+      "name": "category-wardrobes-640.jpg",
+      "width": 640,
+      "height": 480,
+      "originalBytes": 43278,
+      "variants": [
+        {
+          "width": 640,
+          "height": 480,
+          "webpBytes": 28378,
+          "jpegBytes": 38010
+        }
+      ]
+    },
+    {
+      "name": "category-wardrobes-1200.jpg",
+      "width": 1200,
+      "height": 900,
+      "originalBytes": 146412,
+      "variants": [
+        {
+          "width": 640,
+          "height": 480,
+          "webpBytes": 28068,
+          "jpegBytes": 35389
+        },
+        {
+          "width": 1200,
+          "height": 900,
+          "webpBytes": 93852,
+          "jpegBytes": 126798
+        }
+      ]
+    }
+  ]
+}

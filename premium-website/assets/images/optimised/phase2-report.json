@@ -1,0 +1,686 @@
+{
+  "wardrobes": [
+    {
+      "name": "wardrobes-01.jpg",
+      "width": 4032,
+      "height": 3024,
+      "originalBytes": 1101929,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 26922,
+          "jpegBytes": 34317,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 57896,
+          "jpegBytes": 73318,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 160400,
+          "jpegBytes": 196814,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-02.jpg",
+      "width": 3024,
+      "height": 4032,
+      "originalBytes": 724241,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 34952,
+          "jpegBytes": 55763,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 62534,
+          "jpegBytes": 104507,
+          "height": 1280
+        },
+        {
+          "width": 1600,
+          "webpBytes": 150288,
+          "jpegBytes": 244831,
+          "height": 2133
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-03.jpg",
+      "width": 3526,
+      "height": 2644,
+      "originalBytes": 528793,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 14176,
+          "jpegBytes": 23577,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 27720,
+          "jpegBytes": 46301,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 66828,
+          "jpegBytes": 112651,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-04.jpg",
+      "width": 3024,
+      "height": 4032,
+      "originalBytes": 763716,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 31458,
+          "jpegBytes": 49558,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 60084,
+          "jpegBytes": 97356,
+          "height": 1280
+        },
+        {
+          "width": 1600,
+          "webpBytes": 150016,
+          "jpegBytes": 240060,
+          "height": 2133
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-05.jpg",
+      "width": 4032,
+      "height": 2268,
+      "originalBytes": 947276,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 31646,
+          "jpegBytes": 37280,
+          "height": 360
+        },
+        {
+          "width": 960,
+          "webpBytes": 60754,
+          "jpegBytes": 73224,
+          "height": 540
+        },
+        {
+          "width": 1600,
+          "webpBytes": 157144,
+          "jpegBytes": 175437,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-06.jpg",
+      "width": 3456,
+      "height": 4608,
+      "originalBytes": 750257,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 38554,
+          "jpegBytes": 54281,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 73340,
+          "jpegBytes": 105045,
+          "height": 1280
+        },
+        {
+          "width": 1600,
+          "webpBytes": 159214,
+          "jpegBytes": 237867,
+          "height": 2133
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-07.jpg",
+      "width": 3456,
+      "height": 4608,
+      "originalBytes": 946767,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 52526,
+          "jpegBytes": 66322,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 101536,
+          "jpegBytes": 130687,
+          "height": 1280
+        },
+        {
+          "width": 1600,
+          "webpBytes": 231758,
+          "jpegBytes": 304084,
+          "height": 2133
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-08.jpg",
+      "width": 3917,
+      "height": 2938,
+      "originalBytes": 779174,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 33462,
+          "jpegBytes": 42090,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 63138,
+          "jpegBytes": 83230,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 143082,
+          "jpegBytes": 192080,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "name": "wardrobes-09.jpg",
+      "width": 2254,
+      "height": 4000,
+      "originalBytes": 881660,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 41266,
+          "jpegBytes": 65775,
+          "height": 1136
+        },
+        {
+          "width": 960,
+          "webpBytes": 102082,
+          "jpegBytes": 144488,
+          "height": 1704
+        },
+        {
+          "width": 1600,
+          "webpBytes": 320576,
+          "jpegBytes": 420343,
+          "height": 2839
+        }
+      ]
+    }
+  ],
+  "fitted-furniture": [
+    {
+      "name": "fitted-furniture-01.jpg",
+      "width": 4608,
+      "height": 3456,
+      "originalBytes": 918361,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 35596,
+          "jpegBytes": 43598,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 67194,
+          "jpegBytes": 84417,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 144630,
+          "jpegBytes": 192206,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-02.jpg",
+      "width": 4190,
+      "height": 3142,
+      "originalBytes": 1490514,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 41264,
+          "jpegBytes": 47479,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 85382,
+          "jpegBytes": 97513,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 231730,
+          "jpegBytes": 247542,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-03.jpg",
+      "width": 1279,
+      "height": 960,
+      "originalBytes": 86926,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 23864,
+          "jpegBytes": 33353,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 37118,
+          "jpegBytes": 57699,
+          "height": 721
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-04.jpg",
+      "width": 3050,
+      "height": 3050,
+      "originalBytes": 569574,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 26508,
+          "jpegBytes": 38276,
+          "height": 640
+        },
+        {
+          "width": 960,
+          "webpBytes": 48326,
+          "jpegBytes": 71894,
+          "height": 960
+        },
+        {
+          "width": 1600,
+          "webpBytes": 112740,
+          "jpegBytes": 165516,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-05.jpg",
+      "width": 1288,
+      "height": 966,
+      "originalBytes": 152676,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 47024,
+          "jpegBytes": 53279,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 89050,
+          "jpegBytes": 105398,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-06.jpg",
+      "width": 1102,
+      "height": 827,
+      "originalBytes": 146247,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 60788,
+          "jpegBytes": 61896,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 116958,
+          "jpegBytes": 122303,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-07.jpg",
+      "width": 2268,
+      "height": 4032,
+      "originalBytes": 832989,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 85166,
+          "jpegBytes": 98202,
+          "height": 1138
+        },
+        {
+          "width": 960,
+          "webpBytes": 171952,
+          "jpegBytes": 200663,
+          "height": 1707
+        },
+        {
+          "width": 1600,
+          "webpBytes": 389818,
+          "jpegBytes": 470129,
+          "height": 2844
+        }
+      ]
+    },
+    {
+      "name": "fitted-furniture-08.jpg",
+      "width": 4608,
+      "height": 3456,
+      "originalBytes": 1052525,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 43620,
+          "jpegBytes": 50614,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 82792,
+          "jpegBytes": 99649,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 180416,
+          "jpegBytes": 230088,
+          "height": 1200
+        }
+      ]
+    }
+  ],
+  "stairs-residential": [
+    {
+      "name": "stairs-residential-01.jpg",
+      "width": 1944,
+      "height": 2592,
+      "originalBytes": 318376,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 46492,
+          "jpegBytes": 61627,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 79940,
+          "jpegBytes": 113696,
+          "height": 1280
+        },
+        {
+          "width": 1600,
+          "webpBytes": 149200,
+          "jpegBytes": 233485,
+          "height": 2133
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-02.jpg",
+      "width": 2268,
+      "height": 4032,
+      "originalBytes": 717876,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 80838,
+          "jpegBytes": 90480,
+          "height": 1138
+        },
+        {
+          "width": 960,
+          "webpBytes": 159372,
+          "jpegBytes": 182986,
+          "height": 1707
+        },
+        {
+          "width": 1600,
+          "webpBytes": 330198,
+          "jpegBytes": 410736,
+          "height": 2844
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-03.jpg",
+      "width": 3011,
+      "height": 2258,
+      "originalBytes": 540115,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 28700,
+          "jpegBytes": 37505,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 52746,
+          "jpegBytes": 71843,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 125240,
+          "jpegBytes": 167481,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-04.jpg",
+      "width": 1116,
+      "height": 1487,
+      "originalBytes": 203298,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 61498,
+          "jpegBytes": 72968,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 110694,
+          "jpegBytes": 140360,
+          "height": 1279
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-05.jpg",
+      "width": 1078,
+      "height": 1437,
+      "originalBytes": 85792,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 21534,
+          "jpegBytes": 36612,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 36786,
+          "jpegBytes": 64711,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-06.jpg",
+      "width": 1200,
+      "height": 1600,
+      "originalBytes": 332148,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 87682,
+          "jpegBytes": 85460,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 183778,
+          "jpegBytes": 191627,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-07.jpg",
+      "width": 1200,
+      "height": 1600,
+      "originalBytes": 387990,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 127590,
+          "jpegBytes": 113552,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 261952,
+          "jpegBytes": 250205,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "name": "stairs-residential-08.jpg",
+      "width": 1200,
+      "height": 1599,
+      "originalBytes": 131548,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 34820,
+          "jpegBytes": 51364,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 65482,
+          "jpegBytes": 95048,
+          "height": 1279
+        }
+      ]
+    }
+  ],
+  "panelling": [
+    {
+      "name": "panelling-01.jpg",
+      "width": 2962,
+      "height": 3949,
+      "originalBytes": 813772,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 53614,
+          "jpegBytes": 63047,
+          "height": 853
+        },
+        {
+          "width": 960,
+          "webpBytes": 106004,
+          "jpegBytes": 128208,
+          "height": 1280
+        },
+        {
+          "width": 1600,
+          "webpBytes": 249068,
+          "jpegBytes": 311296,
+          "height": 2133
+        }
+      ]
+    },
+    {
+      "name": "panelling-02.jpg",
+      "width": 1288,
+      "height": 966,
+      "originalBytes": 152676,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 47024,
+          "jpegBytes": 53279,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 89050,
+          "jpegBytes": 105398,
+          "height": 720
+        }
+      ]
+    }
+  ],
+  "commercial-projects": [
+    {
+      "name": "commercial-projects-01.jpg",
+      "width": 4032,
+      "height": 3024,
+      "originalBytes": 902275,
+      "variants": [
+        {
+          "width": 640,
+          "webpBytes": 38272,
+          "jpegBytes": 49293,
+          "height": 480
+        },
+        {
+          "width": 960,
+          "webpBytes": 71592,
+          "jpegBytes": 96946,
+          "height": 720
+        },
+        {
+          "width": 1600,
+          "webpBytes": 157222,
+          "jpegBytes": 222032,
+          "height": 1200
+        }
+      ]
+    }
+  ]
+}
